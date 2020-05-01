@@ -1,6 +1,7 @@
 ## LINKS
 1. [VIEWER TEMPLATES](#viewer-mail-templates)
 2. [PERFORMER TEMPLATES](#performer-mail-templates)
+3. [ADMIN TEMPLATES](#admin-mail-templates)
 
 ***
 
@@ -65,6 +66,13 @@
 | `B041` | 同一IP帯からの接続 | 同一IP帯から/--BROADCASTER_ACTION_TYPE--/の接続がありました。<br>すぐに確認して対応してください。<br><br>配信者ID：/-- TALK_BROADCASTER_ID --/<br/>IDFA：/--TALK_FEMALE_IDFA--/<br/><br/>視聴者ID：/-- TALK_VIEWER_ID --/<br>IDFA：/--TALK_MALE_IDFA--/<br><br>IP：/--TALK_USER_IP--/| email && slack | Send an email to CS whenever a performer starts a broadcast/ voice call/ video call with  an existing IP address that's on open or private broadcast. |
 | `MON001` | 新人配信者の前日数値面報告依頼 | /--date--/ 新規登録 配信者<br><br>前日の配信者登録数：/--members--/人<br><br>オープン配信人数：/--open_broadcast_members--/人<br>オープン配信回数：/--open_broadcast_total--/人<br>配信率：/--open_broadcast_rate--/％<br>オープン配信時間：/--open_broadcast_total_duration--/<br>オープン配信平均：/--open_broadcast_average_duration--/<br><br>音声通話人数：/--voice_call_members--/人<br>音声通話回数：/--voice_call_total--/人<br>音声通話率：/--voice_call_rate--/％<br>音声通話時間：/--voice_call_total_duration--/<br>音声通話平均：/--voice_call_average_duration--/<br><br>ビデオ通話人数：/--video_call_members--/人<br>ビデオ通話回数：/--video_call_total--/人<br>ビデオ通話率：/--video_call_rate--/％<br>ビデオ通話時間：/--video_call_total_duration--/<br>ビデオ通話平均：/--video_call_average_duration--/<br><br>メッセージ送信数：/--message_members--/人<br>メッセージ送信通：/--message_total--/通<br>メッセージ送信率：/--message_rate--/％<br>メッセージ送信平均：/--message_average--/通| slack | send a slack message evert 12:00 PM afternoon for numerical report of the new distributor on the previous day. |
 ***
+
+## ADMIN MAIL TEMPLATES
+| CODE | SUBJECT | BODY | TYPE | DESCRIPTION |
+| :---: | --- | --- | --- | --- |
+| `V001` | 新規登録完了時 | マシェトークへのご登録、誠に有難う御座います。<br>新規でご登録頂いた方限定に1000コインプレゼント中☆<br><br>詳しくはコチラから<br>https://machetalk.jp/mobile_app/notification/155<br><br>好みの女の子を見つけて音声通話?を楽しんで下さい♪<br>※こちらのメッセージに返信は行えません。 | email |  send email to CS when viewer registers a new account. |  
+***
+
 
 ## REFERENCES
 - https://docs.google.com/spreadsheets/d/1E64npX3aYf0jPz19gXmVP8wUPtiO60IOpqkqJ-xg4SY/edit#gid=1456230239
