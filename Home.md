@@ -63,7 +63,7 @@
 | `B039` | 【配信者】退会申請 | 件名: 【配信者】退会申請<br><br>退会理由<br>/--WITHDRAWAL_REASON--/<br><br>Device: /--TALK_DEVICE--/<br>iOSVersion: /--TALK_IOS_VERSION--/<br>AndroidVersion: /--TALK_ANDROID_VERSION--/<br>appVersion: /--TALK_APP_VERSION--/<br>Userinfo: /--WITHDRAWAL_REQUESTOR_NICKNAME--///--WITHDRAWAL_REQUESTOR_ID--/<br>Countrycode: /--TALK_COUNTRY_CODE--/<br>isJailBreak: /--TALK_IS_JAIL_BREAK--/<br>VerifyType: /--TALK_VERIFY_TYPE--/ | email | send email to CS whenever a viewer requests for account withdrawal |
 | `B040` | フォローしたライバーが通話待ち | 今なら/--ニックネーム--/さんと通話ができます | push | sends notification to viewers whenever a followed viewer updates call waiting setting |
 | `B041` | 同一IP帯からの接続 | 同一IP帯から/--BROADCASTER_ACTION_TYPE--/の接続がありました。<br>すぐに確認して対応してください。<br><br>配信者ID：/-- TALK_BROADCASTER_ID --/<br/>IDFA：/--TALK_FEMALE_IDFA--/<br/><br/>視聴者ID：/-- TALK_VIEWER_ID --/<br>IDFA：/--TALK_MALE_IDFA--/<br><br>IP：/--TALK_USER_IP--/| email && slack | Send an email to CS whenever a performer starts a broadcast/ voice call/ video call with  an existing IP address that's on open or private broadcast. |
-| `MON001` | 新人配信者の前日数値面報告依頼 | test | send a slack message evert 12:00 PM afternoon for numerical report of the new distributor on the previous day. |
+| `MON001` | 新人配信者の前日数値面報告依頼 | test | slack | send a slack message evert 12:00 PM afternoon for numerical report of the new distributor on the previous day. |
 ***
 
 ## REFERENCES
